@@ -4,21 +4,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Maestro</title>
         <item>
-            <title>1.2.15</title>
-            <pubDate>Fri, 27 Nov 2026 17:42:32 -0700</pubDate>
-            <sparkle:version>31</sparkle:version>
-            <sparkle:shortVersionString>1.2.15</sparkle:shortVersionString>
+            <title>1.2.16</title>
+            <pubDate>Wed, 02 Dec 2026 16:18:52 -0700</pubDate>
+            <sparkle:version>32</sparkle:version>
+            <sparkle:shortVersionString>1.2.16</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.3</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Maestro 1.2.15
+            <description sparkle:format="markdown"><![CDATA[# Maestro 1.2.16
 
-- remote connections alpha
-- some other bugfixes
+- start of codefiles annotations
+- once unfocused, disable editing mode on tab title
+- Fix pane title "flickering" when hovering over transcript text
+- remote connections optimizations
+- a lot of antigravity runtime related bugs fixes
+- changed how the "choose runner" dialog works in cmd+n
 ]]></description>
-            <enclosure url="https://github.com/inacioMattos/maestro-releases/releases/download/build-31/Maestro-31.zip" length="292218674" type="application/octet-stream" sparkle:edSignature="nkLT9Y1dSOY4EF1KwN2urwlxsemWIv23lab6aAD8/+B3hmNtruE7yLycGnWqDUvJrb74B9yqt1APcw5+1oSADA=="></enclosure>
+            <enclosure url="https://github.com/inacioMattos/maestro-releases/releases/download/build-32/Maestro-32.zip" length="291439058" type="application/octet-stream" sparkle:edSignature="4f7mo6OrbeUawMY0jAT83uYR7EPacnkvZjQxKaz+1QIrJdXbPGiJ3FdKwllRhynY2hGRQoxtK+hwFzbapya0BQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 0rfoLeDuTrMM2QseAL7ell942yi+DiOOukLtzyeZRLW0yvmkPDNUx9h/jhbSFA4tZ5azOce+KvMLlFi/pt0HCw==
-length: 1279
+edSignature: aIuziF8TpgMuuJDSXUk9kL8szfzF2xKJkNmLpqibm6JQA2j6CX3bjR04Ot7ZdJfpBjIk427/Zy/P0w/lDR12Dg==
+length: 1521
 -->
