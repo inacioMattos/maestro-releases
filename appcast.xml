@@ -4,22 +4,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Maestro</title>
         <item>
-            <title>1.2.18</title>
-            <pubDate>Fri, 04 Dec 2026 14:44:26 -0700</pubDate>
-            <sparkle:version>34</sparkle:version>
-            <sparkle:shortVersionString>1.2.18</sparkle:shortVersionString>
+            <title>1.2.19</title>
+            <pubDate>Sun, 06 Dec 2026 16:55:17 -0700</pubDate>
+            <sparkle:version>35</sparkle:version>
+            <sparkle:shortVersionString>1.2.19</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.3</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Maestro 1.2.18
+            <description sparkle:format="markdown"><![CDATA[# Maestro 1.2.19
 
-- eye-view improvements: it wont hide pinned tabs && when in eye-mode cmd+f searches normally throughout your whole workspace insted of not what is in eye-mode
-- notch composer was improved to be in-parity with the one from the main macos app
-- notch task title was reworked to not use liquid glass container and titlebar to apply gradient blur and masking
+- agy import from cli
+- agy edit message
+- agy fork
 ]]></description>
-            <enclosure url="https://github.com/inacioMattos/maestro-releases/releases/download/build-34/Maestro-34.zip" length="299555223" type="application/octet-stream" sparkle:edSignature="MK4wOUKYBk2VE9VbO3L9khe7c5beTK4gDb4qNBrEkvEXMMboHN+YWUW87cZ5NPK9DOuaJgG9sRjqLSN0D/27AA=="></enclosure>
+            <enclosure url="https://github.com/inacioMattos/maestro-releases/releases/download/build-35/Maestro-35.zip" length="299566890" type="application/octet-stream" sparkle:edSignature="DpGEY2XB81xrhtdNo7aprVcmqtSci/deX+BM2nKbL02My+ElNwo6sz4RfOKsQelRLuvwxsvaYQwbmeL2f2rNAw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: c2e1HYLgyiQ8Sx/aGZEB7m6BWr5CVkxBdhOpYXrJNqfuimm1h/l5nuKY2eb3YaEaEwlwA9ZQVFH91ky+nivTBw==
-length: 1587
+edSignature: OHWcKeRhGGct51/80oNHoqXmDoIXZxSP5OO0jrT1hKidsj+/BXX0Xw22UvGsA2MApc48HQfFDmk6qw7+HcFMBA==
+length: 1282
 -->
