@@ -4,20 +4,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Maestro</title>
         <item>
-            <title>1.2.20</title>
-            <pubDate>Sun, 06 Dec 2026 18:24:03 -0700</pubDate>
-            <sparkle:version>36</sparkle:version>
-            <sparkle:shortVersionString>1.2.20</sparkle:shortVersionString>
+            <title>1.2.21</title>
+            <pubDate>Mon, 14 Dec 2026 18:31:24 -0700</pubDate>
+            <sparkle:version>37</sparkle:version>
+            <sparkle:shortVersionString>1.2.21</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.3</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Maestro 1.2.20
+            <description sparkle:format="markdown"><![CDATA[# Maestro 1.2.21
 
-- small fix
+- so much stuff =)
 ]]></description>
-            <enclosure url="https://github.com/inacioMattos/maestro-releases/releases/download/build-36/Maestro-36.zip" length="299609249" type="application/octet-stream" sparkle:edSignature="BiF8SVS14aP5hY4rmyssetpcSYfXHty9vLZvUClcZAhfrZz+8t0U8P0x33TAr/3dXIQ5ae8xEyqGyj/7YQkqBQ=="></enclosure>
+            <enclosure url="https://github.com/inacioMattos/maestro-releases/releases/download/build-37/Maestro-37.zip" length="302963957" type="application/octet-stream" sparkle:edSignature="OpRDbRM/8jyPeAH4gfGeferiaX3StHBinmCTI7T25Adxck2DyRI1JPZCqgvihkgFNWltYFE3HVzlptlvLjiqBw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: QGaJ40jhnYV0V8L+7VYFFqH43sZz1cOuIP/ipFSRhFbRyeJxQ0xIsFak78EUYx3osq4rqodba3wLUCZb73q1BQ==
-length: 1242
+edSignature: Tk8A10rFjeVyCW//sazHIJqgGtngGY/mKHD9MrvrqW9wkzbAO64+A/qMh3+uGztP1A3YCkaFIrd1CqYDi/qGCg==
+length: 1249
 -->
