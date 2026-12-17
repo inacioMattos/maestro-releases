@@ -4,25 +4,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Maestro</title>
         <item>
-            <title>1.2.23</title>
-            <pubDate>Wed, 16 Dec 2026 12:56:00 -0700</pubDate>
-            <sparkle:version>39</sparkle:version>
-            <sparkle:shortVersionString>1.2.23</sparkle:shortVersionString>
+            <title>1.2.24</title>
+            <pubDate>Wed, 16 Dec 2026 18:10:55 -0700</pubDate>
+            <sparkle:version>40</sparkle:version>
+            <sparkle:shortVersionString>1.2.24</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.3</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Maestro 1.2.23
+            <description sparkle:format="markdown"><![CDATA[# Maestro 1.2.24
 
-- re-designed user sent attachments
-- new infra for sub-agents
-- revamped task status: removed 'completed' and 'idle' to introduce 'seen' and 'unread'. also combined 'waiting for your input' and 'needs permission' into 'needs you'
-- UI hydration fixes
-- enhanced split tabs layout selection when dragging from the sidebar
-- fix for scroll to bottom button to work even when transcript isnt fully loaded
+- better mermaid diagrams
+- fix to some bugs
 ]]></description>
-            <enclosure url="https://github.com/inacioMattos/maestro-releases/releases/download/build-39/Maestro-39.zip" length="304119325" type="application/octet-stream" sparkle:edSignature="8bXb1mmq8faO8eJHdmWq+B8C5nK3LS+vFZUXVOZ7wqF5cubxit7JAypjmhgPwzwdlSE4SoX4pU6k+gkIdL8iDg=="></enclosure>
+            <enclosure url="https://github.com/inacioMattos/maestro-releases/releases/download/build-40/Maestro-40.zip" length="304908094" type="application/octet-stream" sparkle:edSignature="/UNKY7npJn+ujLFV6t9Y7V5UvmnX/ydHYO8GXuArhnpJVnizQg0kaKockUk638AWVgvf/Ij5pz2t7kXR07TKCA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: CXyTIjm8BkaTKFLfAtLPl/uCMyUu2D4s5xzynH/fe8llOagYFIRHgEbFvPLWecliQIjbMDoQSJzZq0LMxcD4BA==
-length: 1633
+edSignature: nF5CZbkBDLDGHgot0zk0Tp5Qmc4Iki2yJP7HzuatZOOFKCyjcFmb/QlusP1ori70pPgqhnbQUv+nFCtaKMu4DQ==
+length: 1275
 -->
