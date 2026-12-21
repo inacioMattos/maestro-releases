@@ -4,20 +4,27 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Maestro</title>
         <item>
-            <title>1.3</title>
-            <pubDate>Thu, 17 Dec 2026 21:06:15 -0700</pubDate>
-            <sparkle:version>42</sparkle:version>
-            <sparkle:shortVersionString>1.3</sparkle:shortVersionString>
+            <title>1.3.1</title>
+            <pubDate>Mon, 21 Dec 2026 08:12:50 -0700</pubDate>
+            <sparkle:version>43</sparkle:version>
+            <sparkle:shortVersionString>1.3.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.3</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Maestro 1.3
+            <description sparkle:format="markdown"><![CDATA[# Maestro 1.3.1
 
-stuff
+- **Browser annotations** — Annotate elements, text, regions and points, capture screenshots, send notes to agents, receive replies and navigate between annotations. **THIS IS A PREVIEW MID-DEVELOPMENT CYCLE. NOT READY FOR FEEDBACK**
+- **Window preview improvements** — Full-resolution screenshots, smoother Ctrl+Tab and All Tabs transitions, browser previews, expanded split panes and better memory management.
+- **Instant task pane loading** — Cached conversations, sidebar hover preloading, background preparation of unread tasks and seamless transitions from previews to live content.
+- **Early task interactions** — Display activity, permissions and composer state before conversation history finishes loading.
+- **Transcript history fixes** — Fill empty viewport space automatically and preserve reading position during refreshes.
+- **Read receipts** — Reduce the time required to mark a reply as read from 2 seconds to 1.3 seconds.
+- **Background commands** — Stop individual commands without interrupting the agent's turn, with Codex, Claude and Antigravity support.
+- **Large file streaming** — Remove the 20 MB preview limit and support HTTP byte ranges, conditional requests and resumable transfers.
 ]]></description>
-            <enclosure url="https://github.com/inacioMattos/maestro-releases/releases/download/build-42/Maestro-42.zip" length="305186681" type="application/octet-stream" sparkle:edSignature="MtXJKhPRSrWJAx0lB1UxKep1u2Oup6pdZb/zU1y89gH5+PFyu86MwKQorfedlavHXoGOfMwBjE8z96yLRofBAg=="></enclosure>
+            <enclosure url="https://github.com/inacioMattos/maestro-releases/releases/download/build-43/Maestro-43.zip" length="305772733" type="application/octet-stream" sparkle:edSignature="Md7IePFGNAq78WLbtfFvjxJ2NGSb00StoJX1FUxECgXOhcFeYlSi7B3FtIe+LSWiyxlLwvXdrB6+iXejNhd2Dg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: jfOAh7Wb4+txmCgsWNnk8kVIK6dRrjkPF9SqCix0cTPztBX2KHuYwv0hYbeDKWdxKeeNckoH5YyM2XWRkEzaDA==
-length: 1227
+edSignature: m1Mgo4xuZUhrrSwVWPaLVw/2mqpVdlORh4yDWv2+XcH/AA3gjS80ziJnVbS3utx3esQD+81K34J2g0R+iimRBg==
+length: 2454
 -->
