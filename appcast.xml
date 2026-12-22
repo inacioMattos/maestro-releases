@@ -4,20 +4,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Maestro</title>
         <item>
-            <title>1.3.2</title>
-            <pubDate>Tue, 22 Dec 2026 09:59:39 -0700</pubDate>
-            <sparkle:version>44</sparkle:version>
-            <sparkle:shortVersionString>1.3.2</sparkle:shortVersionString>
+            <title>1.3.3</title>
+            <pubDate>Tue, 22 Dec 2026 13:47:08 -0700</pubDate>
+            <sparkle:version>45</sparkle:version>
+            <sparkle:shortVersionString>1.3.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.3</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Maestro 1.3.2
+            <description sparkle:format="markdown"><![CDATA[# Maestro 1.3.3
 
-- agent tab usage infra + plumbing (not ready to be used yet)
+- hotfix for CEF extension issue in chromium
 ]]></description>
-            <enclosure url="https://github.com/inacioMattos/maestro-releases/releases/download/build-44/Maestro-44.zip" length="306646096" type="application/octet-stream" sparkle:edSignature="pCu7YAsxhHZ9BqcsIn8D6iuXtFa3PgkqGINPKnHx4zm3QaNRA/IdooZ8omlABT8C5L0ZOvrXBtqRogViaEwODQ=="></enclosure>
+            <enclosure url="https://github.com/inacioMattos/maestro-releases/releases/download/build-45/Maestro-45.zip" length="306646103" type="application/octet-stream" sparkle:edSignature="2Wb4Zm9ILCXMinSW+DhjaN3c5xCwF0g5CAQh9FXJEPq43wBYalw8+tKm4K/6gQXStd8xr1tVhEyNeVpEQoxdAQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: HRWGoVrWEb0Uc6QGmlUebeseuK23lMg0eMYWlK5Lcl/D1jxa1XbkXUxnPYBFCNUorb0wCy2FKBlMJqRugWrjBg==
-length: 1289
+edSignature: vQMsNxJmXipYJwvnxyw15uEsraq06y1gNBDc8aCXYlgYz1qeKL8OquQgJnIMLbnpiNfXhNATkXLveLUwZRmsAw==
+length: 1272
 -->
